@@ -7,7 +7,7 @@
 **Un launcher minimalista para Android. Menos ruido, más vida.**
 **A minimalist Android launcher. Less noise, more life.**
 
-`v1.6` · Android 8+ · Kotlin + Jetpack Compose
+`v1.7` · Android 8+ · Kotlin + Jetpack Compose
 
 [**⬇ Descargar / Download APK**](https://github.com/MC4116/minimo-descargas/releases/download/ultima/minimo.apk)
 
@@ -24,18 +24,24 @@
 </p>
 
 <p align="center">
-  <img src="docs/bosque-claro.jpg" width="19%" alt="Bosque en claro / Forest, light">
-  <img src="docs/bosque-clima.jpg" width="19%" alt="Bosque, tarjeta Clima / Forest, Weather card">
-  <img src="docs/bosque-musica.jpg" width="19%" alt="Bosque en oscuro, tarjeta Música / Forest, dark, Music card">
-  <img src="docs/bosque-oscuro.jpg" width="19%" alt="Bosque en oscuro / Forest, dark">
-  <img src="docs/bosque-apps.jpg" width="19%" alt="Todas las apps con el abecedario / All apps with the alphabet">
+  <img src="docs/lienzo-dia.jpg" width="19%" alt="Lienzo, diseño Día / Canvas, Day layout">
+  <img src="docs/lienzo-fecha.jpg" width="19%" alt="Lienzo, diseño Fecha / Canvas, Date layout">
+  <img src="docs/lienzo-bloques.jpg" width="19%" alt="Lienzo, diseño Bloques / Canvas, Tiles layout">
+  <img src="docs/lienzo-calendario.jpg" width="19%" alt="Lienzo, página Calendario / Canvas, Calendar page">
+  <img src="docs/lienzo-claro.jpg" width="19%" alt="Lienzo en claro / Canvas, light">
 </p>
-<p align="center"><b>Bosque</b> · <b>Forest</b><br>Nuevo en la 1.6: tarjetas Clima y Música · New in 1.6: Weather and Music cards</p>
+<p align="center"><b>Lienzo</b> · <b>Canvas</b><br>Nuevo en la 1.7: cuatro diseños, cuatro paisajes y más páginas · New in 1.7: four layouts, four landscapes and more pages</p>
+
+<p align="center">
+  <img src="docs/bosque-oscuro.jpg" width="24%" alt="Lienzo, diseño Tarjeta con el paisaje Bosque / Canvas, Card layout with the Forest landscape">
+  <img src="docs/bosque-apps.jpg" width="24%" alt="Todas las apps con el abecedario / All apps with the alphabet">
+</p>
+<p align="center">El diseño Tarjeta y todas tus apps por el abecedario · The Card layout and all your apps by letter</p>
 
 <p align="center">
   <img src="docs/presets.jpg" width="24%" alt="Presets en Apariencia / Presets in Appearance">
 </p>
-<p align="center"><b>Presets</b><br>Nuevo en la 1.6: guarda tu estilo y recupéralo con un toque · New in 1.6: save your look and get it back with one tap</p>
+<p align="center"><b>Presets</b><br>Guarda tu estilo y recupéralo con un toque · Save your look and get it back with one tap</p>
 
 <p align="center">
   <img src="docs/escritorio-tokyo-night.jpg" width="24%" alt="Escritorio, Tokyo Night / Desktop, Tokyo Night">
@@ -80,8 +86,8 @@ Mínimo cambia la pantalla de inicio de tu móvil por algo tranquilo: la hora, t
 - Tu tiempo de pantalla de hoy, sin juicios.
 
 **Apariencia**
-- Tres estilos: normal, **Bosque** y **Escritorio**.
-- **Bosque**: el día en vertical, un bosque con niebla en el borde y tus apps con iconos de línea, en claro, oscuro o automático. Desliza el dedo por las letras del borde y salen ahí mismo todas tus apps. La tarjeta de arriba tiene tres páginas: el día, el clima de las próximas horas y tu música, con una línea que ondea mientras suena (se puede quitar).
+- Tres estilos: normal, **Lienzo** y **Escritorio**.
+- **Lienzo** (antes Bosque): cuatro diseños de inicio. **Día**, con el día en letras grandes; **Fecha**, con el número enorme; **Bloques**, con el clima, tu próximo evento, la hora, la música y tus apps en tarjetas; y **Tarjeta**. Cuatro paisajes: bosque, ola, costa y piedra, en claro, oscuro o automático. Arriba deslizas entre las páginas que elijas: clima, música, calendario, agenda, tiempo de pantalla, tareas, notas y estado del móvil. En Día, Fecha y Tarjeta, desliza el dedo por las letras del borde y salen ahí mismo todas tus apps.
 - **Escritorio**: el inicio en paneles, como un escritorio de Linux. Reloj, apps, clima, avisos, música, tiempo de pantalla y dock, con una barra arriba. También calendario, notas, una foto y los datos del móvil. Mantén pulsado un panel para moverlo y tira del espacio entre dos para cambiar su tamaño; si quitas uno, los demás ocupan su sitio. Cinco paletas (Tokyo Night, Catppuccin, Gruvbox, Nord y Negro), cada una con su fondo.
 - **Tres presets**: guarda todo el aspecto (estilo, colores, letra, fondo con su foto, reloj e iconos) en un botón y recupéralo con un toque.
 - 14 letras, tema claro, oscuro o automático.
@@ -142,8 +148,8 @@ Mínimo swaps your phone's home screen for something calm: the time, your favori
 - Today's screen time, no judgment.
 
 **Appearance**
-- Three styles: regular, **Forest** and **Desktop**.
-- **Forest**: the day written vertically, a misty forest on the edge and your apps with line icons, in light, dark or automatic. Slide your finger down the letters on the edge and all your apps appear right there. The top card has three pages: the day, the weather for the next hours and your music, with a line that ripples while it plays (optional).
+- Three styles: regular, **Canvas** and **Desktop**.
+- **Canvas** (formerly Forest): four home layouts. **Day**, with the day in big letters; **Date**, with a huge number; **Tiles**, with the weather, your next event, the time, your music and your apps in cards; and **Card**. Four landscapes: forest, wave, coast and stone, in light, dark or automatic. At the top you swipe between the pages you choose: weather, music, calendar, agenda, screen time, tasks, notes and phone status. In Day, Date and Card, slide your finger down the letters on the edge and all your apps appear right there.
 - **Desktop**: your home screen in panels, like a Linux desktop. Clock, apps, weather, notifications, music, screen time and dock, with a bar on top. Calendar, notes, a photo and your phone's info too. Hold a panel to move it and drag the space between two to resize them; remove one and the rest fill the space. Five palettes (Tokyo Night, Catppuccin, Gruvbox, Nord and Black), each with its own wallpaper.
 - **Three presets**: save the whole look (style, colors, font, wallpaper with its photo, clock and icons) in a button and get it back with one tap.
 - 14 fonts, light, dark or automatic theme.
