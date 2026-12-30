@@ -6,7 +6,7 @@
 
 ## Español
 
-_Última actualización: 22 de diciembre de 2026_
+_Última actualización: 30 de diciembre de 2026_
 
 Mínimo es un launcher (pantalla de inicio) para Android, hecho por Gabriel. Funciona dentro de tu teléfono: **no tiene cuentas, no tiene anuncios y no usa rastreadores.** Lo poco que sale del teléfono está en la tabla de abajo. Mínimo es gratis y no tiene compras dentro de la app.
 
@@ -15,8 +15,8 @@ Mínimo es un launcher (pantalla de inicio) para Android, hecho por Gabriel. Fun
 | Dato o permiso | Para qué se usa | ¿Sale del teléfono? |
 |---|---|---|
 | Lista de apps instaladas | Mostrar tus apps, buscarlas y abrirlas. | No |
-| Estadísticas de uso de apps («Acceso a uso», opcional) | Mostrar tu tiempo de pantalla en Espacio mental y Mi espacio y el «Recordatorio suave». | No |
-| Servicio de Accesibilidad (opcional) | Solo para bloquear la pantalla con doble toque y para bajar la barra de notificaciones con un gesto. No lee el contenido de la pantalla ni lo que escribes. | No |
+| Estadísticas de uso de apps («Acceso a uso», opcional) | Mostrar tu tiempo de pantalla en Espacio mental y Mi espacio, el «Recordatorio suave» y contar el tiempo de las apps con límite. | No |
+| Servicio de Accesibilidad (opcional) | Solo para bloquear la pantalla con doble toque, bajar la barra de notificaciones con un gesto y volver al inicio cuando se acaba el límite de tiempo de una app; para eso mira qué app está abierta. No lee el contenido de la pantalla ni lo que escribes. | No |
 | Acceso a notificaciones (opcional) | Tarjeta de música (ver qué suena y controlarlo) y «Notificaciones tranquilas» (una línea con tus avisos bajo el reloj). Los avisos se procesan en memoria y no se guardan ni se envían. | No |
 | Ubicación aproximada (opcional, tarjeta del tiempo) | Mostrar el tiempo de tu zona. | Sí: las coordenadas aproximadas (o la ciudad que escribas) se envían a [Open-Meteo](https://open-meteo.com/en/terms) para pedir la previsión. Mínimo no las guarda. |
 | Calendario (opcional) | Mostrar tus próximos eventos. | No |
@@ -51,7 +51,7 @@ Escríbeme en [Issues de minimo-descargas](https://github.com/MC4116/minimo-desc
 
 ## English
 
-_Last updated: December 22, 2026_
+_Last updated: December 30, 2026_
 
 Mínimo is an Android home screen launcher made by Gabriel. It works inside your phone: **no accounts, no ads, and no trackers.** The little that leaves the phone is listed in the table below. Mínimo is free and has no in-app purchases.
 
@@ -60,8 +60,8 @@ Mínimo is an Android home screen launcher made by Gabriel. It works inside your
 | Data or permission | What it is used for | Does it leave the phone? |
 |---|---|---|
 | Installed apps list | Show, search and open your apps. | No |
-| App usage statistics ("Usage access", optional) | Show your screen time in Mind space and My space, and the "Soft reminder". | No |
-| Accessibility service (optional) | Only to lock the screen with a double tap and to pull down the notification shade with a gesture. It does not read screen content or what you type. | No |
+| App usage statistics ("Usage access", optional) | Show your screen time in Mind space and My space, the "Soft reminder", and count the time of apps with a limit. | No |
+| Accessibility service (optional) | Only to lock the screen with a double tap, pull down the notification shade with a gesture and go back home when an app's time limit runs out; for that it checks which app is open. It does not read screen content or what you type. | No |
 | Notification access (optional) | Music card (see and control what is playing) and "Calm notifications" (one line with your alerts under the clock). Notifications are processed in memory and never stored or sent. | No |
 | Approximate location (optional, weather card) | Show the weather for your area. | Yes: approximate coordinates (or the city you type) are sent to [Open-Meteo](https://open-meteo.com/en/terms) to get the forecast. Mínimo does not store them. |
 | Calendar (optional) | Show your upcoming events. | No |
